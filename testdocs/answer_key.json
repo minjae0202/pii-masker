@@ -1,0 +1,1074 @@
+{
+ "report_01.pdf": [
+  {
+   "type": "이름",
+   "value": "최승민",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주민등록번호",
+   "value": "741020-2821426",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-9385-2681",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "광주광역시 북구 용봉로 226",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "윤민준",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "접수번호",
+   "value": "251310-1471497",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "사무실번호",
+   "value": "02-378-2322",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "제갈미경",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이메일",
+   "value": "user795@example.com",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "한예준",
+   "expect": "mask",
+   "limit": true
+  }
+ ],
+ "report_02.pdf": [
+  {
+   "type": "이름",
+   "value": "서현우",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주민등록번호",
+   "value": "921103-2094020",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-6843-7166",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "인천광역시 남동구 인하로 148",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "권지호",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "접수번호",
+   "value": "251328-3381201",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "사무실번호",
+   "value": "02-382-6062",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "report_03.pdf": [
+  {
+   "type": "이름",
+   "value": "신도윤",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주민등록번호",
+   "value": "870926-2417488",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-9166-2907",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "인천광역시 남동구 인하로 216",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "류미경",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "접수번호",
+   "value": "251319-2803027",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "사무실번호",
+   "value": "02-365-9486",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "이영수",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이메일",
+   "value": "user786@example.com",
+   "expect": "mask",
+   "limit": false
+  }
+ ],
+ "report_04.pdf": [
+  {
+   "type": "이름",
+   "value": "최재원",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주민등록번호",
+   "value": "740221-2707058",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-3333-8898",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "광주광역시 북구 용봉로 280",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "장순자",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "접수번호",
+   "value": "251526-4843992",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "사무실번호",
+   "value": "02-351-6040",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "신예준",
+   "expect": "mask",
+   "limit": true
+  }
+ ],
+ "report_05.pdf": [
+  {
+   "type": "이름",
+   "value": "임현우",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주민등록번호",
+   "value": "930812-1272745",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-3455-8507",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "광주광역시 북구 용봉로 239",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "안미경",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "접수번호",
+   "value": "251411-4961346",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "사무실번호",
+   "value": "02-355-1550",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "권영수",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이메일",
+   "value": "user365@example.com",
+   "expect": "mask",
+   "limit": false
+  }
+ ],
+ "report_06.pdf": [
+  {
+   "type": "이름",
+   "value": "권수빈",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주민등록번호",
+   "value": "770812-1204038",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "01088502053",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "대구광역시 수성구 달구벌대로 75",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "권민준",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "접수번호",
+   "value": "251419-1639771",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "사무실번호",
+   "value": "02-311-1003",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "report_07.pdf": [
+  {
+   "type": "이름",
+   "value": "윤하은",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주민등록번호",
+   "value": "820301-2696864",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-9953-5399",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "광주광역시 북구 용봉로 70",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "송지우",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "접수번호",
+   "value": "251523-3088534",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "사무실번호",
+   "value": "02-360-3149",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "제갈수빈",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이메일",
+   "value": "user238@example.com",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "류유진",
+   "expect": "mask",
+   "limit": true
+  }
+ ],
+ "report_08.pdf": [
+  {
+   "type": "이름",
+   "value": "안소율",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주민등록번호",
+   "value": "720701-1408260",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-3433-9520",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "서울특별시 마포구 월드컵로 27",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "오가은",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "접수번호",
+   "value": "251317-4343681",
+   "expect": "keep",
+   "limit": false
+  },
+  {
+   "type": "사무실번호",
+   "value": "02-398-1422",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "apply_01.pdf": [
+  {
+   "type": "이름",
+   "value": "임정훈",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-2988-9152",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이메일",
+   "value": "user577@example.com",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "경기도 고양시 덕양구 화중로 79",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "권재원",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "apply_02.pdf": [
+  {
+   "type": "이름",
+   "value": "제갈도윤",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "01015594202",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이메일",
+   "value": "user762@example.com",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "경기도 고양시 덕양구 화중로 24",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "유선전화",
+   "value": "031-961-1335",
+   "expect": "mask",
+   "limit": true
+  },
+  {
+   "type": "이름",
+   "value": "정영수",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "apply_03.pdf": [
+  {
+   "type": "이름",
+   "value": "안지호",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-4047-7389",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이메일",
+   "value": "user379@example.com",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "대구광역시 수성구 달구벌대로 273",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "강가은",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "apply_04.pdf": [
+  {
+   "type": "이름",
+   "value": "장정훈",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-7811-5713",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이메일",
+   "value": "user578@example.com",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "경기도 고양시 덕양구 화중로 167",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "유선전화",
+   "value": "031-967-5486",
+   "expect": "mask",
+   "limit": true
+  },
+  {
+   "type": "이름",
+   "value": "최예준",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "apply_05.pdf": [
+  {
+   "type": "이름",
+   "value": "김도윤",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "01064137684",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이메일",
+   "value": "user658@example.com",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "경기도 고양시 덕양구 화중로 14",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "제갈은지",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "apply_06.pdf": [
+  {
+   "type": "이름",
+   "value": "조하은",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "01055954513",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이메일",
+   "value": "user683@example.com",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "주소",
+   "value": "인천광역시 남동구 인하로 289",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "유선전화",
+   "value": "031-912-5320",
+   "expect": "mask",
+   "limit": true
+  },
+  {
+   "type": "이름",
+   "value": "최소율",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "roster_01.pdf": [
+  {
+   "type": "이름",
+   "value": "이가은",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-4039-2741",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "장은지",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-2047-5768",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "강현우",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-5196-2030",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "신현우",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-7791-1252",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "최지우",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-1376-6077",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "최순자",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-6739-6160",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "홍재원",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "roster_02.pdf": [
+  {
+   "type": "이름",
+   "value": "한재원",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-4532-8580",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "제갈하은",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-7130-9212",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "서유진",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-6837-1944",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "김유진",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-6415-5744",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "임소율",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-6224-1332",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "조순자",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "roster_03.pdf": [
+  {
+   "type": "이름",
+   "value": "최수빈",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-3010-2937",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "오재원",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-5951-1471",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "류지호",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-6832-7804",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "서지우",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-7897-4597",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "강순자",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-1465-9869",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "장지호",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-4739-1382",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "황소율",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "roster_04.pdf": [
+  {
+   "type": "이름",
+   "value": "정은지",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-2465-3937",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "남궁영수",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-5345-6582",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "이민준",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-4978-8709",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "윤영수",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-3471-7538",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "윤순자",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-5518-6630",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "권정훈",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "roster_05.pdf": [
+  {
+   "type": "이름",
+   "value": "임예준",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-3593-7726",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "황민준",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-6807-9572",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "이수빈",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-2379-5899",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "송현우",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-3260-2650",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "송예준",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-6025-1731",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "서순자",
+   "expect": "keep",
+   "limit": false
+  }
+ ],
+ "roster_06.pdf": [
+  {
+   "type": "이름",
+   "value": "안하은",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-2401-3324",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "한순자",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-5283-6085",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "류예준",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-3657-5799",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "송유진",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-6852-3195",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "조민준",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-8864-7924",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "송수빈",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "휴대폰번호",
+   "value": "010-9457-1483",
+   "expect": "mask",
+   "limit": false
+  },
+  {
+   "type": "이름",
+   "value": "정수빈",
+   "expect": "keep",
+   "limit": false
+  }
+ ]
+}
